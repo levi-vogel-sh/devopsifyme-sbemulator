@@ -23,7 +23,7 @@ FROM mcr.microsoft.com/dotnet/sdk:7.0 AS build-env
     WORKDIR /app/src/ServiceBusEmulator.Host
     RUN dotnet publish -c Release -o /app/out
 
-FROM mcr.microsoft.com/dotnet/aspnet:7.0
+FROM mcr.microsoft.com/dotnet/aspnet:7.0-bookworm-slim
 
     ENV DOTNET_ENVIRONMENT=Docker
 
